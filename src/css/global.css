@@ -17,7 +17,11 @@ body {
     Arial,
     sans-serif;
   background: var(--bg-gradient);
+  background-image: url('public/img4.jpg');
+  background-size: cover;
+  background-position: center;
   background-attachment: fixed;
+  backdrop-filter: blur(15px);
   color: var(--text-main);
   min-height: 100vh;
   display: flex;
