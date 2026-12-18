@@ -17,7 +17,7 @@ body {
     Arial,
     sans-serif;
   background: var(--bg-gradient);
-  background-image: url('public/img4.jpg');
+  background-image: url('/img4.jpg');
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
